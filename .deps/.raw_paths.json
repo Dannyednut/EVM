@@ -48,5 +48,6 @@
   "@uniswap/v3-core@1.0.0/contracts/interfaces/pool/IUniswapV3PoolOwnerActions.sol": ".deps/npm/@uniswap/v3-core@1.0.0/contracts/interfaces/pool/IUniswapV3PoolOwnerActions.sol",
   "@uniswap/v3-core@1.0.0/contracts/interfaces/pool/IUniswapV3PoolEvents.sol": ".deps/npm/@uniswap/v3-core@1.0.0/contracts/interfaces/pool/IUniswapV3PoolEvents.sol",
   "@uniswap/v3-core@1.0.0/contracts/interfaces/callback/IUniswapV3FlashCallback.sol": ".deps/npm/@uniswap/v3-core@1.0.0/contracts/interfaces/callback/IUniswapV3FlashCallback.sol",
-  "contracts@0.4.0/Reserves.sol": ".deps/npm/contracts@0.4.0/Reserves.sol"
+  "contracts@0.4.0/Reserves.sol": ".deps/npm/contracts@0.4.0/Reserves.sol",
+  "hardhat@3.23.0/console.sol": ".deps/npm/hardhat@3.23.0/console.sol"
 }
